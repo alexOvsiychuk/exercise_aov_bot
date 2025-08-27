@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+ENV/
+env/
+.venv/
+env.bak/
+venv.bak/
+
+# Database files
+*.sqlite3
+*.db
+*.db-journal
+
+# IDEs
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+.env
+
+# Alembic/migrations (бинарные/кэш-файлы)
+alembic/versions/*.pyc
+alembic/versions/__pycache__/
+
+# Log files
+*.log
+
+# Misc
+*.bak
+*.swp
